@@ -12,24 +12,24 @@ export default function card() {
     <div className="card">
       <h1 className="ultra">Booking an Event</h1>
 
-      <label for="name">Name:</label>
+      <label for="name" onkeypress="myFunction()">Name:</label>
       <input type="text" id="name" name="name" required />
 
-      <label className="occasion">Occasion:</label>
+      <label className="occasion" onkeypress="myFunction()">Occasion:</label>
       <input type="text" id="occasion" name="occasion" required />
 
-      <label for="time">Time:</label>
+      <label for="time" onkeypress="myFunction()">Time:</label>
       <input type="time" id="time" name="time" required />
 
-      <label for="date">Date:</label>
+      <label for="date" onkeypress="myFunction()">Date:</label>
       <input type="date" id="date" name="date" required />
 
-      <label for="address">Address:</label>
+      <label for="address" onkeypress="myFunction()">Address:</label>
       <input type="text" id="address" name="address" required />
-      <label for="email">Email/Phone Number:</label>
+      <label for="email" onkeypress="myFunction()">Email/Phone Number:</label>
       <input type="email" id="email" name="email" required />
 
-      <label for="message">Message/Request:</label>
+      <label for="message" >Message/Request:</label>
       <input type="text" id="Message/Request" name="message" required />
 
       <button onClick={() => setUseButton(true)} className="confirm">
