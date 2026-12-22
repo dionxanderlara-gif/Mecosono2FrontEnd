@@ -166,7 +166,7 @@ function Collection() {
 
       <main className="collection">
 
-        <h1 className="page-title">
+        <h1 className="page-title text-5xl">
           Our Collections
         </h1>
 
