@@ -171,6 +171,21 @@ function Collection() {
         </h1>
 
 
+<div className="carousel-container">
+    <div className="carousel-track">
+      <div className="image-card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+      <div className="card"></div>
+    </div>
+</div>
+
 <div className="collection-intro">
   <p>
     A CURATED SELECTION OF MUSIC, STORIES
@@ -179,8 +194,10 @@ function Collection() {
   <p>
     DISCOVER THE WORLD OF MECOSONO.
   </p>
+  <p>
+    facere. prodere. animare.
+  </p>
 </div>
-
 
         
 
@@ -198,27 +215,22 @@ function Collection() {
 
               <div className="flip-card-inner">
 
-                
                 <div className="flip-card-front">
                   <img src={item.image} alt={item.title} />
                 </div>
 
-
-
-        <div className="flip-card-back">
-
-            <h2>{item.title}</h2>
-            <div className="description-divider"></div>
-            <p>{item.description}</p>
-            <p>{item.details}</p>
-            <p className="flip-hint">
-              CLICK TO RETURN
-            </p>
-
-</div>
-
+                <div className="flip-card-back">
+                  <h2>{item.title}</h2>
+                  <div className="description-divider"></div>
+                  <p>{item.description}</p>
+                  <p>{item.details}</p>
+                  <p className="flip-hint">
+                    CLICK TO RETURN
+                  </p>
+                </div>
 
               </div>
+
             </div>
 
           ))}

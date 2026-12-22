@@ -10,7 +10,7 @@
 body {
   font-family: 'Montserrat', sans-serif;
   color: #f5f5f9;
-  background-color: #414141;
+  background-color: #141414;
 }
 
 
@@ -21,39 +21,6 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 35px 5%;
-}
-
-
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 25px 0;
-  margin-bottom: 75px;
-}
-
-.logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 30px;
-  font-weight: 500;
-  letter-spacing: 1px;
-  color: white;
-}
-
-.nav-links {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  transition: opacity 0.3s ease;
-  display: flex;
-  gap: 35px;
-}
-
-.nav-links a:hover {
-  opacity: 0.6;
-  color: white;
-  font-size: 14px;
-  text-decoration: none;
 }
 
 
@@ -68,7 +35,13 @@ body {
   padding: 0;
   background: transparent;
   color: #f5f1e9;
-  border-radius: 0;
+  border: 1px solid #ffffff;
+  border-radius: 100px;
+  background-color: rgb(67, 70, 71);
+  padding-top: 20px;
+  padding-right: 50px;
+  padding-bottom: 20px;
+  padding-left: 50px;
   text-align: center;
   font-family: ultra;
   src: url('public/Cedarville_Cursive.ttf');
@@ -88,7 +61,7 @@ body {
 .collection-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 40px 30px;
+  gap: 50px 100px;
   width: 100%;
 }
 
@@ -198,8 +171,6 @@ body {
 }
 
 
-/* CARD DESCRIPTION DESIGN */
-
 .flip-card-back {
   display: flex;
   flex-direction: column;
@@ -266,4 +237,43 @@ body {
   font-family: 'Montserrat', sans-serif;
   font-size: 10px;
   letter-spacing: 2px;
+}
+
+/* slider styles */
+
+.carousel-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 20px 0;
+  margin-top: 150px;
+}
+
+.card{
+  flex: 0 0 auto;
+  width: 200px;
+  height: 300px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  border-radius: 20px;
+  margin: 0 10px;
+}
+
+.carousel-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
