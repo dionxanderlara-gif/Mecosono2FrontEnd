@@ -241,39 +241,65 @@ body {
 
 /* slider styles */
 
-.carousel-container {
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-  padding: 20px 0;
-  margin-top: 150px;
+.carousel {
+  width: 90%;
 }
 
-.card{
-  flex: 0 0 auto;
-  width: 200px;
-  height: 300px;
-  background-color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-weight: bold;
-  border-radius: 20px;
-  margin: 0 10px;
-}
-
-.carousel-track {
+.track {
   display: flex;
   width: max-content;
-  animation: scroll 20s linear infinite;
+  will-change: transform;
+  animation: scroll 10s linear infinite;
 }
 
 @keyframes scroll {
-  0% {
-    transform: translateX(0);
+  to {
+    transform: translateX(-30%);
   }
-  100% {
-    transform: translateX(-50%);
+  
+}
+
+
+.item{
+  width: 200px;
+  height: 250px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  margin-right: 15px;
+  overflow: hidden;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s filter .4s;
+}
+
+.carousel:hover .item img {
+  filter: grayscale(.8)
+}
+
+.item:hover img {
+  filter: grayscale(0) !important;
+  transform: scale(1.06);
+}
+
+.carousel:hover .track {
+  animation-play-state: paused;
+}
+
+@media (max-width: 760px) {
+  .carousel {
+    width: 95%;
+  }
+
+  .item {
+    width: 180px;
+    height: 150px;
+    border-radius: 12px;
+    margin-right: 12px;
+
   }
 }

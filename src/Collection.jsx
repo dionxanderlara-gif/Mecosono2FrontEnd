@@ -154,37 +154,50 @@ function Collection() {
   return (
     <>
 
-      <nav className="navbar">
-        <div className="logo">◉ mecosono</div>
-
-        <div className="nav-links">
-          <a href="/">HOME</a>
-          <a href="/collection">COLLECTIONS</a>
-          <a href="/booking">BOOKING</a>
-        </div>
-      </nav>
-
       <main className="collection">
 
         <h1 className="page-title text-5xl">
           Our Collections
         </h1>
 
+      <div className="carousel">
+        <div className="track">
+          <div className="item"><img src="src/assets/HERSTORY.jpg" alt="1" /></div>
+          <div className="item"><img src="src/assets/SCINTILLATE-SOUND-OF-YOUTH.jpg" alt="2" /></div>
+          <div className="item"><img src="src/assets/PASSAGES.jpg" alt="3" /></div>
+          <div className="item"><img src="src/assets/VIA-ROMANA.jpg" alt="4" /></div>
+          <div className="item"><img src="src/assets/APERITIFS.jpg" alt="5" /></div>
+          <div className="item"><img src="src/assets/MISTY-NIGHTS.jpg" alt="6" /></div>
+          <div className="item"><img src="src/assets/FABLES.jpg" alt="7" /></div>
+          <div className="item"><img src="src/assets/ODYSSEY.jpg" alt="8" /></div>
+          <div className="item"><img src="src/assets/BALIK-TANAW.jpg" alt="9" /></div>
+          <div className="item"><img src="src/assets/NEW-BEGINNINGS.jpg" alt="10" /></div>
+          <div className="item"><img src="src/assets/CADENZA.jpg" alt="11" /></div>
+          <div className="item"><img src="src/assets/HALIGI.jpg" alt="12" /></div>
+          <div className="item"><img src="src/assets/LEGATO.jpg" alt="13" /></div>
+          <div className="item"><img src="src/assets/SWEET-LIKE-CHERRY.jpg" alt="14" /></div>
+          <div className="item"><img src="src/assets/SINAG.jpg" alt="15" /></div>
+          <div className="item"><img src="src/assets/LIWANAG_MECOSONO.jpg" alt="16" /></div>
+          <div className="item"><img src="src/assets/HERSTORY.jpg" alt="1" /></div>
+          <div className="item"><img src="src/assets/SCINTILLATE-SOUND-OF-YOUTH.jpg" alt="2" /></div>
+          <div className="item"><img src="src/assets/PASSAGES.jpg" alt="3" /></div>
+          <div className="item"><img src="src/assets/VIA-ROMANA.jpg" alt="4" /></div>
+          <div className="item"><img src="src/assets/APERITIFS.jpg" alt="5" /></div>
+          <div className="item"><img src="src/assets/MISTY-NIGHTS.jpg" alt="6" /></div>
+          <div className="item"><img src="src/assets/FABLES.jpg" alt="7" /></div>
+          <div className="item"><img src="src/assets/ODYSSEY.jpg" alt="8" /></div>
+          <div className="item"><img src="src/assets/BALIK-TANAW.jpg" alt="9" /></div>
+          <div className="item"><img src="src/assets/NEW-BEGINNINGS.jpg" alt="10" /></div>
+          <div className="item"><img src="src/assets/CADENZA.jpg" alt="11" /></div>
+          <div className="item"><img src="src/assets/HALIGI.jpg" alt="12" /></div>
+          <div className="item"><img src="src/assets/LEGATO.jpg" alt="13" /></div>
+          <div className="item"><img src="src/assets/SWEET-LIKE-CHERRY.jpg" alt="14" /></div>
+          <div className="item"><img src="src/assets/SINAG.jpg" alt="15" /></div>
+          <div className="item"><img src="src/assets/LIWANAG_MECOSONO.jpg" alt="16" /></div>
+        </div>
+      </div>
 
-<div className="carousel-container">
-    <div className="carousel-track">
-      <div className="image-card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-      <div className="card"></div>
-    </div>
-</div>
+    
 
 <div className="collection-intro">
   <p>
@@ -199,7 +212,7 @@ function Collection() {
   </p>
 </div>
 
-        
+      
 
         <div className="collection-grid">
 
