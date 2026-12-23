@@ -189,7 +189,7 @@ function Collection() {
           <div className="item"><img src="src/assets/BALIK-TANAW.jpg" alt="9" /></div>
           <div className="item"><img src="src/assets/NEW-BEGINNINGS.jpg" alt="10" /></div>
           <div className="item"><img src="src/assets/CADENZA.jpg" alt="11" /></div>
-          <div className="item"><img src="src/assets/HALIGI.jpg" alt="12" /></div>
+          <div className="item"><img src="src/assets/HALIGI.jpg" alt="12" /></div> 
           <div className="item"><img src="src/assets/LEGATO.jpg" alt="13" /></div>
           <div className="item"><img src="src/assets/SWEET-LIKE-CHERRY.jpg" alt="14" /></div>
           <div className="item"><img src="src/assets/SINAG.jpg" alt="15" /></div>
